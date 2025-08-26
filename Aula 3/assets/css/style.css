@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: bonder-Box;
+
+}
+
+body {
+    font-family: cursive;
+    color: darkorchid;
+    background-color: cornsilk;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0;
+}
+
+/*Header */
+.header {
+    background-color: blueviolet;
+    color: purple;
+    padding: 2rem;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: #f3f3f3;
+}
+
+.main {
+    background-color: fuchsia;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+.section {
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 2px solid #ecf0f1;
+}
+
+.section h2 {
+    color: #2c3e50;
+    font-size: 1.8ram;
+    padding-bottom: 0.5ram;
+    border-bottom: 3px solid #3498db display inline-block;
+}
+
+h1 {
+    color: #2c3e50;
+    font-size: 2.5rem;
+    margin: 1rem 0;
+}
+
+h2 {
+    color: #34495e;
+    font-size: 2rem;
+    margin: 1rem 0;
+}
+
+h3 {
+    color: #34495e;
+    font-size: 2rem;
+    margin: 1rem 0;
+}
+
+h4 {
+    color: #34495e;
+    font-size: 2rem;
+    margin: 1rem 0;
+}
+
+h5 {
+    color: #34495e;
+    font-size: 2rem;
+    margin: 1rem 0;
+}
+
+h6 {
+    color: #34495e;
+    font-size: 2rem;
+    margin: 1rem 0;
+}

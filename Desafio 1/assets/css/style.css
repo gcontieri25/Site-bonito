@@ -1,0 +1,19 @@
+body{
+ background-color: rgb(194, 245, 208);
+}
+
+*{
+    margin: 0;
+}
+
+.header{
+    background-color:green
+}
+p{
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+h1{
+   font-size: 30px;
+    font-family: inherit;
+}
